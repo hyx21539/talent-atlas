@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talent Atlas · Community directory</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="people.js"></script><script defer src="directory.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <strong><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="16" cy="16" r="14"/><ellipse cx="16" cy="16" rx="6.5" ry="14" transform="rotate(35 16 16)"/><path d="M4 9Q12 18 28 23M2 16Q11 27 24 28M9 4Q23 6 30 16"/></svg>Talent Atlas</strong>
+  <span>Portfolio demo &nbsp; / &nbsp; Fictional profiles</span>
+</div></header>
+<main class="wrap">
+  <h1>Community directory</h1>
+  <div class="controls">
+    <input type="search" id="search" aria-label="Search people and skills" placeholder="Search by name, skill or project…">
+    <select id="city" aria-label="Town"><option value="">All towns</option></select>
+    <select id="field" aria-label="Field"><option value="">All fields</option></select>
+    <button id="saved" aria-pressed="false">Saved (0)</button>
+    <button id="reset">Clear filters</button>
+  </div>
+  <div class="grid">
+    <section aria-label="Results" class="panel">
+      <div class="panelHead"><b>People</b><span role="status" id="count"></span></div>
+      <div id="rows"></div>
+    </section>
+    <div>
+      <article id="profile" tabindex="-1"></article>
+      <div role="alert" id="warning"></div>
+      <section class="panel distribution"><div class="panelHead"><b>People by town</b><span>Current results</span></div><div id="chart"></div></section>
+    </div>
+  </div>
+  <footer>Saved profiles stay in this browser. All names, towns and projects are fictional.</footer>
+</main>
+</body></html>

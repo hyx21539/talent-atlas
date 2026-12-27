@@ -1,0 +1,16 @@
+// All people, places and projects are fictional.
+const people = [
+  ['Nora Bell','Cartographer','Westhaven','Environment','Mapping the tidal edge','Nora works with coastal communities to document changes in the shoreline. Her latest field guide combines hand-drawn maps and tide records so walkers can plan a route across the estuary.', ['Cartography','Field research','GIS']],
+  ['Eli Park','Interaction designer','Alder Bay','Design','A quieter way to navigate','Eli designs tactile signs for busy public spaces. Visitors to a local gallery helped test a raised floor plan at the entrance.', ['Wayfinding','Prototyping','Accessibility']],
+  ['Mira Chen','Robotics engineer','Pinewick','Engineering','A closer look at the canopy','Mira builds lightweight camera rigs for forest surveys. Her team designed a mount that can be adjusted from the ground.', ['Robotics','C++','Imaging']],
+  ['Theo Reed','Sound artist','Westhaven','Arts','A harbour in twelve sounds','Theo records working harbours at different hours. His listening stations pair each recording with a short story from a dockworker.', ['Field recording','Oral history']],
+  ['Ada Lane','Marine biologist','Alder Bay','Environment','A census of tide pools','Ada teaches families to track small changes in tidal habitats. Her illustrated worksheets let visitors record observations without disturbing the pools.', ['Ecology','Education','Field research']],
+  ['Iris Cole','Textile designer','Pinewick','Design','Dyes from the orchard','Iris turns discarded fruit skins into textile dyes. A colour library at her studio helps other makers reproduce the results.', ['Textiles','Natural dyes']],
+  ['Noah Kim','Software engineer','Westhaven','Engineering','An open workshop calendar','Noah built a shared booking calendar for neighbourhood workshops. Volunteers can publish available benches and coordinate repairs at multiple sites.', ['Java','SQL','Web development']],
+  ['Luca Wells','Printmaker','Pinewick','Arts','The old station in layers','Luca makes linocuts of railway buildings. He runs a monthly public workshop where visitors print their own postcards.', ['Printmaking','Education']],
+  ['Ava Stone','Urban forester','Westhaven','Environment','An atlas of shade','Ava maps summer shade along walking routes. She works with schools to identify blocks where new trees would make the biggest difference.', ['GIS','Urban planning','Ecology']],
+  ['Mae Lin','Civil engineer','Alder Bay','Engineering','A footbridge for the marsh','Mae designs low-impact crossings for wetlands. Her modular deck lets a small team replace worn sections without heavy equipment.', ['Structures','Materials']],
+  ['Finn Blair','Type designer','Westhaven','Design','The market alphabet','Finn collects hand-painted lettering from old market stalls. His workshop turns shopkeepers’ sketches into a shared typeface.', ['Lettering','Typography']],
+  ['June Vale','Ceramic artist','Alder Bay','Arts','Clay in the classroom','June builds portable pottery kits for schools. Each set includes local clay samples and a guide to the rocks they came from.', ['Ceramics','Education']]
+].map(([name,role,city,field,title,work,skills]) =>
+  ({id:name.toLowerCase().replaceAll(' ', '-'), name,role,city,field,title,work,skills}));
