@@ -1,5 +1,7 @@
 # Talent Atlas
 
+[**Open the live demo**](https://hyx21539.github.io/talent-atlas/)
+
 A small organization asked me to build a directory to introduce local talent. This portfolio edition recreates the discovery workflow with 12 fictional people, their skills and examples of their work.
 
 ![A directory showing a cartographer’s project, a list of people and a breakdown by town](docs/preview.png)
