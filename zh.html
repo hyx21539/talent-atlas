@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人才图谱 · Talent Atlas</title>
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/analysis.css">
+</head>
+<body>
+    <!-- 顶部控制栏 -->
+    <div class="top-controls">
+        <div class="control-left">
+            <h1>人才图谱</h1>
+            <span>虚构示例</span>
+        </div>
+        <div class="control-right">
+            <div class="filter-group">
+                <label>筛选：</label>
+                <select id="filterSelect" aria-label="统计维度">
+                    <option value="">全部数据</option>
+                    <option value="category">人才类别</option>
+                    <option value="field">所属领域</option>
+                    <option value="education">学历学位</option>
+                    <option value="ageGroup">年龄段</option>
+                    <option value="province">省份</option>
+                </select>
+                <button id="applyFilter" class="btn-primary">应用筛选</button>
+            </div>
+            <button id="clearFilter" class="btn-clear">清除筛选</button>
+            <a class="nav-btn" href="index.html" lang="en">English</a>
+        </div>
+    </div>
+
+    <!-- 数据统计栏 -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <span class="stat-number" id="totalTalents">0</span>
+            <span class="stat-label">总人数</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" id="maleTalents">0</span>
+            <span class="stat-label">男性</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" id="femaleTalents">0</span>
+            <span class="stat-label">女性</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" id="filteredCount">0</span>
+            <span class="stat-label">筛选后</span>
+        </div>
+    </div>
+
+    <!-- 地图区域 -->
+    <div class="map-container">
+        <div id="chinaMap" class="map"></div>
+        <!-- 地图图例 -->
+        <div class="legend" id="mapLegend">
+            <div class="legend-title">图例</div>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #2e7bd1;"></span>
+                    <span>较少</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #42c2ff;"></span>
+                    <span>中等</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #a0f1ff;"></span>
+                    <span>较多</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧侧边栏 -->
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>人才搜索</h3>
+                <button class="close-sidebar" id="closeSidebar">×</button>
+            </div>
+            <div class="sidebar-content">
+                <div class="search-section">
+                    <input type="text" id="talentSearch" placeholder="搜索姓名、学校、城市…" class="search-input">
+                    <button id="searchBtn" class="search-btn">搜索</button>
+                </div>
+                <div class="search-results" id="searchResults">
+                    <div class="no-results">点击地图省份查看该地区人才</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="libs/echarts/echarts.min.js"></script>
+    <script src="libs/echarts/china.geo.b64.js"></script>
+    <script src="assets/js/demo.js"></script>
+    <script src="assets/js/analysis.js"></script>
+</body>
+</html>
